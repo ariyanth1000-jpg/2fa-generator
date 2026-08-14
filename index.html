@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Check Live</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #fff;
+}
+
+.webview {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+/* Website */
+iframe {
+    position: absolute;
+    left: 0;
+    top: -25%;
+
+    width: 100%;
+    height: 500%;
+
+    border:  0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="webview">
+    <iframe src="https://www.twofa.co"></iframe>
+</div>
+
+</body>
+</html>
